@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T22:41:16.327Z",
+  "generatedAt": "2026-12-04T21:59:33.559Z",
   "source": "github-actions",
   "arcs": {
     "drum-island": {
@@ -24,8 +24,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:16.327Z",
-      "lastSuccessAt": "2026-11-27T22:41:16.327Z"
+      "lastAttemptAt": "2026-12-04T21:59:33.559Z",
+      "lastSuccessAt": "2026-12-04T21:59:33.559Z"
     },
     "alabasta": {
       "arcId": "alabasta",
@@ -59,8 +59,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:17.327Z",
-      "lastSuccessAt": "2026-11-27T22:41:17.327Z"
+      "lastAttemptAt": "2026-12-04T21:59:34.690Z",
+      "lastSuccessAt": "2026-12-04T21:59:34.690Z"
     },
     "jaya": {
       "arcId": "jaya",
@@ -81,8 +81,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:18.002Z",
-      "lastSuccessAt": "2026-11-27T22:41:18.002Z"
+      "lastAttemptAt": "2026-12-04T21:59:35.468Z",
+      "lastSuccessAt": "2026-12-04T21:59:35.468Z"
     },
     "skypea": {
       "arcId": "skypea",
@@ -120,8 +120,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:18.648Z",
-      "lastSuccessAt": "2026-11-27T22:41:18.648Z"
+      "lastAttemptAt": "2026-12-04T21:59:36.149Z",
+      "lastSuccessAt": "2026-12-04T21:59:36.149Z"
     },
     "long-long-ring": {
       "arcId": "long-long-ring",
@@ -136,8 +136,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:19.355Z",
-      "lastSuccessAt": "2026-11-27T22:41:19.355Z"
+      "lastAttemptAt": "2026-12-04T21:59:36.861Z",
+      "lastSuccessAt": "2026-12-04T21:59:36.861Z"
     },
     "little-garden": {
       "arcId": "little-garden",
@@ -155,8 +155,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:20.003Z",
-      "lastSuccessAt": "2026-11-27T22:41:20.003Z"
+      "lastAttemptAt": "2026-12-04T21:59:37.542Z",
+      "lastSuccessAt": "2026-12-04T21:59:37.542Z"
     },
     "water-seven": {
       "arcId": "water-seven",
@@ -189,8 +189,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:20.651Z",
-      "lastSuccessAt": "2026-11-27T22:41:20.651Z"
+      "lastAttemptAt": "2026-12-04T21:59:38.226Z",
+      "lastSuccessAt": "2026-12-04T21:59:38.226Z"
     },
     "enies-lobby": {
       "arcId": "enies-lobby",
@@ -230,8 +230,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:21.403Z",
-      "lastSuccessAt": "2026-11-27T22:41:21.403Z"
+      "lastAttemptAt": "2026-12-04T21:59:38.929Z",
+      "lastSuccessAt": "2026-12-04T21:59:38.929Z"
     },
     "post-war": {
       "arcId": "post-war",
@@ -252,8 +252,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:22.023Z",
-      "lastSuccessAt": "2026-11-27T22:41:22.023Z"
+      "lastAttemptAt": "2026-12-04T21:59:39.595Z",
+      "lastSuccessAt": "2026-12-04T21:59:39.595Z"
     },
     "wano": {
       "arcId": "wano",
@@ -329,8 +329,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:22.673Z",
-      "lastSuccessAt": "2026-11-27T22:41:22.673Z"
+      "lastAttemptAt": "2026-12-04T21:59:40.278Z",
+      "lastSuccessAt": "2026-12-04T21:59:40.278Z"
     },
     "wano-onigashima-paced": {
       "arcId": "wano-onigashima-paced",
@@ -344,8 +344,8 @@
       "status": "ok",
       "via": "nyaa-view-download-url",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:23.372Z",
-      "lastSuccessAt": "2026-11-27T22:41:23.372Z"
+      "lastAttemptAt": "2026-12-04T21:59:41.053Z",
+      "lastSuccessAt": "2026-12-04T21:59:41.053Z"
     },
     "egghead": {
       "arcId": "egghead",
@@ -371,17 +371,17 @@
         "magnet:?xt=urn%3Abtih%3A531d70c452d0baef273ede6eb93b2cf8929ba89c&dn=%5BOne+Pace%5D%5B1084-1085%5D+Egghead+16+%5B1080p%5D%5B7A93DCC5%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3Ae0f3e1d51a96441941c30534d0e962c7e1426cb0&dn=%5BOne+Pace%5D%5B1085-1086%5D+Egghead+17+%5B1080p%5D%5B76281ED9%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3A5c75cb08152979cf745ddc3b0ef240eca6551d91&dn=%5BOne+Pace%5D%5B1087-1088%5D+Egghead+18+%5B1080p%5D%5B24DEE374%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-        "magnet:?xt=urn%3Abtih%3Acf747af3f246da16cb0e3f7fdbd90bbeb812158a&dn=%5BOne+Pace%5D%5B1089-1090%5D+Egghead+19+Extended+%5B1080p%5D%5BCF226ADC%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+        "magnet:?xt=urn%3Abtih%3Aa730af57f74d14bd063173ed8985a8e59f5b0706&dn=%5BOne+Pace%5D%5B1089-1090%5D+Egghead+19+%5B1080p%5D%5B73E70A0E%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3A14e21e5e2fd27144364c8087534c820353a7df68&dn=%5BOne+Pace%5D%5B1091-1092%5D+Egghead+20+%5B1080p%5D%5BB974EFD7%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-        "magnet:?xt=urn%3Abtih%3Afbff9896ddec6fba04416ae0b377199b4593bcd2&dn=%5BOne+Pace%5D%5B1093-1094%5D+Egghead+21+Extended+%5B1080p%5D%5B2C16CBB5%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+        "magnet:?xt=urn%3Abtih%3Afb0e602faab6b4d689a29f33a54caa6530c83a54&dn=%5BOne+Pace%5D%5B1093-1094%5D+Egghead+21+%5B1080p%5D%5BDBDB2978%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3A2be2c88d0fe32ecee3bec1197081ce4391592fcc&dn=%5BOne+Pace%5D%5B1095-1096%5D+Egghead+22+%5B1080p%5D%5B958F4943%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce"
       ],
       "linkCount": 22,
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-11-27T22:41:23.873Z",
-      "lastSuccessAt": "2026-11-27T22:41:23.873Z"
+      "lastAttemptAt": "2026-12-04T21:59:41.554Z",
+      "lastSuccessAt": "2026-12-04T21:59:41.554Z"
     }
   }
 }
