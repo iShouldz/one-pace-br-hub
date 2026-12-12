@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:59:33.559Z",
+  "generatedAt": "2026-12-12T07:03:22.552Z",
   "source": "github-actions",
   "arcs": {
     "drum-island": {
@@ -24,8 +24,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:33.559Z",
-      "lastSuccessAt": "2026-12-04T21:59:33.559Z"
+      "lastAttemptAt": "2026-12-12T07:03:22.552Z",
+      "lastSuccessAt": "2026-12-12T07:03:22.552Z"
     },
     "alabasta": {
       "arcId": "alabasta",
@@ -59,8 +59,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:34.690Z",
-      "lastSuccessAt": "2026-12-04T21:59:34.690Z"
+      "lastAttemptAt": "2026-12-12T07:03:23.905Z",
+      "lastSuccessAt": "2026-12-12T07:03:23.905Z"
     },
     "jaya": {
       "arcId": "jaya",
@@ -81,8 +81,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:35.468Z",
-      "lastSuccessAt": "2026-12-04T21:59:35.468Z"
+      "lastAttemptAt": "2026-12-12T07:03:24.590Z",
+      "lastSuccessAt": "2026-12-12T07:03:24.590Z"
     },
     "skypea": {
       "arcId": "skypea",
@@ -120,8 +120,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:36.149Z",
-      "lastSuccessAt": "2026-12-04T21:59:36.149Z"
+      "lastAttemptAt": "2026-12-12T07:03:25.264Z",
+      "lastSuccessAt": "2026-12-12T07:03:25.264Z"
     },
     "long-long-ring": {
       "arcId": "long-long-ring",
@@ -136,8 +136,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:36.861Z",
-      "lastSuccessAt": "2026-12-04T21:59:36.861Z"
+      "lastAttemptAt": "2026-12-12T07:03:26.023Z",
+      "lastSuccessAt": "2026-12-12T07:03:26.023Z"
     },
     "little-garden": {
       "arcId": "little-garden",
@@ -155,8 +155,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:37.542Z",
-      "lastSuccessAt": "2026-12-04T21:59:37.542Z"
+      "lastAttemptAt": "2026-12-12T07:03:26.691Z",
+      "lastSuccessAt": "2026-12-12T07:03:26.691Z"
     },
     "water-seven": {
       "arcId": "water-seven",
@@ -189,8 +189,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:38.226Z",
-      "lastSuccessAt": "2026-12-04T21:59:38.226Z"
+      "lastAttemptAt": "2026-12-12T07:03:27.359Z",
+      "lastSuccessAt": "2026-12-12T07:03:27.359Z"
     },
     "enies-lobby": {
       "arcId": "enies-lobby",
@@ -230,8 +230,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:38.929Z",
-      "lastSuccessAt": "2026-12-04T21:59:38.929Z"
+      "lastAttemptAt": "2026-12-12T07:03:28.048Z",
+      "lastSuccessAt": "2026-12-12T07:03:28.048Z"
     },
     "post-war": {
       "arcId": "post-war",
@@ -252,8 +252,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:39.595Z",
-      "lastSuccessAt": "2026-12-04T21:59:39.595Z"
+      "lastAttemptAt": "2026-12-12T07:03:28.700Z",
+      "lastSuccessAt": "2026-12-12T07:03:28.700Z"
     },
     "wano": {
       "arcId": "wano",
@@ -261,7 +261,7 @@
       "sourceUrl": "https://nyaa.si/?f=0&c=0_0&q=wano+%5BOne+Pace%5D+1080p",
       "pages": 6,
       "links": [
-        "magnet:?xt=urn%3Abtih%3A7ffbac3cd827eed21309b4c451135564b82029eb&dn=%5BOne+Pace%5D%5B909-911%5D+Wano+02+Extended+%5B1080p%5D%5B6F26FDAB%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+        "magnet:?xt=urn%3Abtih%3A7a76ae41f0ec5f223d3b3851fb3a71814262d1c8&dn=%5BOne+Pace%5D%5B909-911%5D+Wano+02+%5B1080p%5D%5B8538EDC4%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3Aa95a47258e52e42532aa2960a0e0a979c1d259a8&dn=%5BOne+Pace%5D%5B909-910%5D+Wano+01+%5B1080p%5D%5BF15AFDE0%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3A7d694013793318e42338ea04e42d233e90bb5cac&dn=%5BOne+Pace%5D%5B911-912%5D+Wano+03+%5B1080p%5D%5B410FD111%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3Ad9d64d29a0644c3524cca5ccab2bb4aeb77cc767&dn=%5BOne+Pace%5D%5B913%5D+Wano+04+%5B1080p%5D%5BE937ED2B%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
@@ -322,15 +322,15 @@
         "magnet:?xt=urn%3Abtih%3A8591276ee893656f5cc68805f0e0d1578f3f5486&dn=%5BOne+Pace%5D%5B1007-1008%5D+Wano+59+%5B1080p%5D%5B2ED1FD82%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3A27afaf13601c48f68e9832517848ee416973f9ed&dn=%5BOne+Pace%5D%5B1009-1010%5D+Wano+60+%5B1080p%5D%5B27E7EE1C%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3A5a7292f7b9455dbb511a944862f7394f7982b5e9&dn=%5BOne+Pace%5D%5B1011-1012%5D+Wano+61+%5B1080p%5D%5B1EF3F26C%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
-        "magnet:?xt=urn%3Abtih%3A405a772fb6c8a3a1f6a0b98fe17167d71320e402&dn=%5BOne+Pace%5D%5B1012-1013%5D+Wano+62+%5B1080p%5D%5B562018E8%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+        "magnet:?xt=urn%3Abtih%3A6d6dc2ce4bf05c8e8291a4aa33dcb5387bb71019&dn=%5BOne+Pace%5D%5B1012-1013%5D+Wano+62+Extended+%5B1080p%5D%5B3EC45BF1%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
         "magnet:?xt=urn%3Abtih%3A632e2a5b62653bc2a7c962defaef8be8755a6d14&dn=%5BOne+Pace%5D%5B1014-1015%5D+Wano+63+%5B1080p%5D%5B45539BC1%5D.mkv&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce"
       ],
       "linkCount": 63,
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:40.278Z",
-      "lastSuccessAt": "2026-12-04T21:59:40.278Z"
+      "lastAttemptAt": "2026-12-12T07:03:29.376Z",
+      "lastSuccessAt": "2026-12-12T07:03:29.376Z"
     },
     "wano-onigashima-paced": {
       "arcId": "wano-onigashima-paced",
@@ -344,8 +344,8 @@
       "status": "ok",
       "via": "nyaa-view-download-url",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:41.053Z",
-      "lastSuccessAt": "2026-12-04T21:59:41.053Z"
+      "lastAttemptAt": "2026-12-12T07:03:30.101Z",
+      "lastSuccessAt": "2026-12-12T07:03:30.101Z"
     },
     "egghead": {
       "arcId": "egghead",
@@ -380,8 +380,8 @@
       "status": "ok",
       "via": "nyaa-rss-aggregated",
       "message": null,
-      "lastAttemptAt": "2026-12-04T21:59:41.554Z",
-      "lastSuccessAt": "2026-12-04T21:59:41.554Z"
+      "lastAttemptAt": "2026-12-12T07:03:30.602Z",
+      "lastSuccessAt": "2026-12-12T07:03:30.602Z"
     }
   }
 }
